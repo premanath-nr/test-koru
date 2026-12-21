@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#042f2e" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="accent" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.5" />
+  <path
+    d="M27 16C27 14.8954 27.8954 14 29 14H35C36.1046 14 37 14.8954 37 16V27H48C49.1046 27 50 27.8954 50 29V35C50 36.1046 49.1046 37 48 37H37V48C37 49.1046 36.1046 50 35 50H29C27.8954 50 27 49.1046 27 48V37H16C14.8954 37 14 36.1046 14 35V29C14 27.8954 14.8954 27 16 27H27V16Z"
+    fill="url(#accent)"
+  />
+  <path
+    d="M32 21C35.5 24.5 37.5 28.5 37.5 32C37.5 35.5 35.1 38.5 32 41C28.9 38.5 26.5 35.5 26.5 32C26.5 28.5 28.5 24.5 32 21Z"
+    fill="#ecfdf5"
+    fill-opacity="0.92"
+  />
+</svg>
